@@ -33,7 +33,7 @@ trait AcumulusTestUtils
         return static::getAcumulusComponent()->getAcumulusModel()->getAcumulusContainer();
     }
 
-    protected function getTestsPath(): string
+    protected static function getTestsPath(): string
     {
         return dirname(__FILE__, 2);
     }
