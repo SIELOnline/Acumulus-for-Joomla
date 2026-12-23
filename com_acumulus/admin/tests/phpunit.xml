@@ -4,10 +4,14 @@
         <directory>Unit/Joomla</directory>
     </testsuite>
     <testsuite name="integration_hs">
+        <directory>Integration/Joomla/Helpers</directory>
+        <directory>Integration/Joomla/Mail</directory>
         <directory>Integration/Joomla/Shop</directory>
         <directory>Integration/Joomla/HikaShop</directory>
     </testsuite>
     <testsuite name="integration_vm">
+        <directory>Integration/Joomla/Helpers</directory>
+        <directory>Integration/Joomla/Mail</directory>
         <directory>Integration/Joomla/Shop</directory>
         <directory>Integration/Joomla/VirtueMart</directory>
     </testsuite>
